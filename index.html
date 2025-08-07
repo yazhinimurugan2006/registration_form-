@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="form-container">
+  <h2>Registration Form</h2>
+  <form id="registrationForm" >
+    <label for="name">Full Name:
+      <span class="error" id="error-name">* Required</span>
+    </label>
+    <input type="text" id="name" name="name" />
+
+    <label for="email">Email:
+      <span class="error" id="error-email">* Required</span>
+    </label>
+    <input type="email" id="email" name="email" />
+
+    <label for="mobile">Mobile Number:
+      <span class="error" id="error-mobile">* Required</span>
+    </label>
+    <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" title="Enter 10-digit mobile number"/>
+
+    <label for="college">College:
+      <span class="error" id="error-college">* Required</span>
+    </label>
+    <input type="text" id="college" name="college" />
+
+    <label for="password">Password:
+      <span class="error" id="error-password">* Required</span>
+    </label>
+    <input type="password" id="password" name="password" />
+
+    <label for="confirm_password">Confirm Password:
+      <span class="error" id="error-confirm">* Required</span>
+    </label>
+    <input type="password" id="confirm_password" name="confirm_password" />
+
+    <button type="submit">Register</button>
+    <div class="success" id="successMsg">Form submitted successfully!</div>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
